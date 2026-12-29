@@ -40,7 +40,7 @@
         x='50%' text-anchor='middle'
         letter-spacing='normal'>
         <textPath xlink:href='#path1'>
-            Model Context Protocol (MCP) Servers &amp; SDKs
+            Local-First Scraping SDKs, AI News Feeds &amp; Browser Tools
         </textPath>
     </text>
         <path id='path2'>
@@ -54,7 +54,7 @@
         x='50%' text-anchor='middle'
         letter-spacing='normal'>
         <textPath xlink:href='#path2'>
-            Full-Stack Web Platforms &amp; Cross-City Mobile Apps
+            Full-Stack Web Apps, Data Pipelines &amp; Automation Workflows
         </textPath>
     </text>
 </svg>
