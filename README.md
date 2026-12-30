@@ -56,8 +56,6 @@
 - **[markdown-converter](https://github.com/deveshkolte/markdown-converter)** — Converts PDF, Office, HTML, and EPUB files to clean Markdown, then chunks and embeds them locally (MiniLM + ChromaDB) for RAG. FastAPI + Next.js. [Web demo](https://markitdown-web.vercel.app)
 - **[tweet4D](https://github.com/deveshkolte/tweet4D)** — Draft-only writing workbench for X/Twitter: tweet, thread, and reply drafts, a growth plan, and a transparent heuristic scorer built on X's published ranking structure. [Live demo](https://tweet4-d.vercel.app)
 - **[prompt-enhancer](https://github.com/deveshkolte/prompt-enhancer)** — Chrome Manifest V3 extension that rewrites rough prompts into structured prompts inline on 21 AI sites (OpenRouter, OpenAI, Gemini).
-- **[dayflow](https://github.com/deveshkolte/dayflow)** — One-day team hackathon HRMS prototype: NestJS + Prisma/PostgreSQL API, Next.js admin console, Vite/React employee portal.
-- **[youtube-telegram-bot](https://github.com/deveshkolte/youtube-telegram-bot)** — n8n workflow that turns a YouTube link sent to a Telegram bot into a short summary (Supadata + OpenRouter).
 
 ---
 
