@@ -20,7 +20,7 @@
 
 <table width="100%">
   <tr>
-    <td width="100%" valign="top">
+    <td colspan="2" width="100%" valign="top">
       <h3><a href="https://github.com/deveshkolte/RAGmortem">RAGmortem</a> &nbsp;<img src="https://img.shields.io/pypi/v/ragmortem?color=238636&label=PyPI&style=flat-square" alt="PyPI version" /></h3>
       <p>Local-first, deterministic root-cause debugger for RAG pipelines. Isolates retrieval, ranking, generation, and abstention failures offline on CPU — no LLM judge, no API keys.</p>
       <p><code>Python</code> <code>NLI</code> <code>OpenTelemetry</code> <code>192 tests</code> <code>Apache-2.0</code></p>
@@ -42,7 +42,7 @@
     </td>
   </tr>
   <tr>
-    <td width="100%" valign="top">
+    <td colspan="2" width="100%" valign="top">
       <p><b><a href="https://github.com/deveshkolte/FareSnap">FareSnap</a></b> &nbsp;<img src="https://img.shields.io/badge/archived%20prototype-lightgrey?style=flat-square" alt="Archived prototype" /><br />
       Archived Expo/React Native prototype for Indian ride + metro fare comparison, with an ONDC Beckn TRV10 gateway and geo engines. Kept as a reference implementation.<br />
       <code>React Native</code> <code>Expo</code> <code>TypeScript</code> <code>ONDC</code> <code>MIT</code> · <a href="https://github.com/deveshkolte/FareSnap"><b>GitHub</b></a> · <a href="https://github.com/deveshkolte/FareSnap/releases/latest"><b>Latest APK</b></a></p>
