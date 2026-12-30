@@ -43,20 +43,6 @@
       <p><a href="https://github.com/deveshkolte/unscrape"><b>GitHub</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/deveshkolte/markdown-converter">markdown-converter</a> &nbsp;<img src="https://img.shields.io/badge/demo-Vercel-000000?style=flat-square&logo=vercel" alt="Vercel" /></h4>
-      <p>Converts PDF, Office, HTML, and EPUB files to clean Markdown, then chunks and embeds them locally (MiniLM + ChromaDB) for RAG. FastAPI backend + Next.js UI.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>ChromaDB</code> <code>MIT</code></p>
-      <p><a href="https://github.com/deveshkolte/markdown-converter"><b>GitHub</b></a> · <a href="https://markitdown-web.vercel.app"><b>Web demo</b></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/deveshkolte/tweet4D">tweet4D</a> &nbsp;<img src="https://img.shields.io/badge/demo-Vercel-000000?style=flat-square&logo=vercel" alt="Vercel" /></h4>
-      <p>Draft-only writing workbench for X/Twitter: tweet, thread, and reply drafts, a growth plan, and a transparent heuristic scorer based on X's published ranking structure.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>OpenRouter</code> <code>Tailwind</code></p>
-      <p><a href="https://github.com/deveshkolte/tweet4D"><b>GitHub</b></a> · <a href="https://tweet4-d.vercel.app"><b>Live demo</b></a></p>
-    </td>
-    <td width="50%" valign="top">
       <h4><a href="https://github.com/deveshkolte/FareSnap">FareSnap</a> &nbsp;<img src="https://img.shields.io/badge/status-archived%20prototype-lightgrey?style=flat-square" alt="Archived" /></h4>
       <p>Archived Expo/React Native prototype for Indian ride + metro fare comparison, with an ONDC Beckn TRV10 gateway and geo engines. Kept as a reference implementation.</p>
       <p><code>React Native</code> <code>Expo</code> <code>TypeScript</code> <code>ONDC</code> <code>MIT</code></p>
@@ -67,6 +53,8 @@
 
 ### More public projects
 
+- **[markdown-converter](https://github.com/deveshkolte/markdown-converter)** — Converts PDF, Office, HTML, and EPUB files to clean Markdown, then chunks and embeds them locally (MiniLM + ChromaDB) for RAG. FastAPI + Next.js. [Web demo](https://markitdown-web.vercel.app)
+- **[tweet4D](https://github.com/deveshkolte/tweet4D)** — Draft-only writing workbench for X/Twitter: tweet, thread, and reply drafts, a growth plan, and a transparent heuristic scorer built on X's published ranking structure. [Live demo](https://tweet4-d.vercel.app)
 - **[prompt-enhancer](https://github.com/deveshkolte/prompt-enhancer)** — Chrome Manifest V3 extension that rewrites rough prompts into structured prompts inline on 21 AI sites (OpenRouter, OpenAI, Gemini).
 - **[dayflow](https://github.com/deveshkolte/dayflow)** — One-day team hackathon HRMS prototype: NestJS + Prisma/PostgreSQL API, Next.js admin console, Vite/React employee portal.
 - **[youtube-telegram-bot](https://github.com/deveshkolte/youtube-telegram-bot)** — n8n workflow that turns a YouTube link sent to a Telegram bot into a short summary (Supadata + OpenRouter).
