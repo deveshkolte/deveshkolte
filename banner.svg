@@ -22,8 +22,6 @@
   <rect x="0" y="0" width="1280" height="360" rx="18" fill="url(#grid)" mask="url(#gridmask)" opacity="0.6"/>
   <rect x="0.75" y="0.75" width="1278.5" height="358.5" rx="17.25" fill="none" stroke="#263345" stroke-width="1.5" opacity="0.8"/>
 
-  <text x="1218" y="322" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="300" font-weight="700" letter-spacing="-10" fill="none" stroke="#263345" stroke-width="2" opacity="0.8">DK</text>
-
   <rect x="72" y="56" width="9" height="9" fill="#E3B341"/>
   <text x="93" y="65" font-family="ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, monospace" font-size="14" letter-spacing="2.2" fill="#8B949E">BANGALORE, INDIA</text>
   <text x="1208" y="65" text-anchor="end" font-family="ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, monospace" font-size="14" letter-spacing="1.2" fill="#5D6673">github.com/deveshkolte</text>
