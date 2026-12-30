@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Devesh Kolte — CS student in Bangalore building AI-powered tools, LLM applications, and automation workflows" />
+  <img src="./hero.svg" width="100%" alt="Devesh Kolte — CS student in Bangalore building AI-powered tools, LLM applications, and automation workflows" />
 </p>
 
 <p align="center">
